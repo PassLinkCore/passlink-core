@@ -1,0 +1,84 @@
+[package]
+name = "passlink-core"
+version = "0.1.0"
+edition = "2024"
+authors = ["PassLink Team"]
+description = "Zero-Knowledge Password Manager Core - Per-entry isolation, E2E encryption"
+license = "LicenseRef-PassLink"
+repository = "https://github.com/PassLinkCore/passlink-core"
+keywords = ["password-manager", "zero-knowledge", "encryption", "security"]
+categories = ["cryptography", "authentication"]
+
+[lib]
+name = "passlink_core"
+path = "src/lib.rs"
+
+[features]
+default = ["full"]
+full = ["storage", "connection", "qr"]
+storage = ["dep:rusqlite"]
+connection = ["dep:tokio", "dep:tokio-tungstenite", "dep:futures-util"]
+qr = ["dep:qrcode", "dep:image"]
+# Memory protection - locks secrets in RAM, prevents swap
+# NOTE: This feature allows limited unsafe code for mlock syscalls
+mlock = ["dep:memsec"]
+
+[dependencies]
+# Crypto - audited libraries
+chacha20poly1305 = "0.10"
+argon2 = "0.5"
+blake3 = "1.5"
+x25519-dalek = { version = "2.0", features = ["static_secrets"] }
+rand = "0.8"
+hkdf = "0.12"
+
+# Storage
+rusqlite = { version = "0.31", features = ["bundled-sqlcipher"], optional = true }
+
+# Network
+tokio = { version = "1", features = ["full", "sync", "rt-multi-thread", "macros"], optional = true }
+tokio-tungstenite = { version = "0.21", features = ["native-tls"], optional = true }
+futures-util = { version = "0.3", optional = true }
+url = "2.5"
+
+# TOTP
+totp-rs = { version = "5.4", features = ["otpauth", "gen_secret"] }
+
+# QR
+qrcode = { version = "0.14", optional = true }
+image = { version = "0.25", optional = true }
+
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# UUID
+uuid = { version = "1", features = ["v4", "serde"] }
+
+# Time
+chrono = { version = "0.4", features = ["serde"] }
+
+# Error handling
+thiserror = "1"
+
+# Constant-time comparisons (SECURITY: prevents timing attacks)
+subtle = "2.5"
+
+# Base64
+base64 = "0.22"
+
+# CRITICAL: Zeroize sensitive data
+zeroize = { version = "1", features = ["derive"] }
+
+# Secrecy wrapper
+secrecy = { version = "0.8", features = ["serde"] }
+
+# Hex
+hex = "0.4"
+
+# Memory locking (optional - uses mlock syscall)
+memsec = { version = "0.7", optional = true }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full", "test-util"] }
+tempfile = "3"

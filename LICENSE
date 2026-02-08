@@ -1,0 +1,108 @@
+PassLink Core License
+Version 1.0
+
+Copyright (c) 2024 PassLink Team. All rights reserved.
+
+TERMS AND CONDITIONS
+
+1. DEFINITIONS
+
+"Software" means the PassLink Core library and all associated source code,
+documentation, and related materials.
+
+"Commercial Use" means any use of the Software for direct or indirect
+commercial advantage or monetary compensation, including but not limited to:
+- Selling products or services that incorporate the Software
+- Offering the Software as a service (SaaS)
+- Using the Software in a product sold to third parties
+- Using the Software in internal business operations for profit
+
+"Security Research" means analyzing the Software to identify vulnerabilities,
+verify security claims, or audit cryptographic implementations.
+
+"Personal Use" means use by an individual for non-commercial purposes.
+
+2. PERMITTED USES
+
+You are permitted to:
+
+a) View, read, and analyze the source code for any purpose.
+
+b) Conduct Security Research and report vulnerabilities to the PassLink Team.
+
+c) Fork and modify the Software for Personal Use only.
+
+d) Use the Software for educational and academic purposes.
+
+e) Reference the Software in security audits, publications, and research papers.
+
+3. PROHIBITED USES
+
+You are NOT permitted to:
+
+a) Use the Software for any Commercial Use without a separate commercial license
+   from the PassLink Team.
+
+b) Distribute, sublicense, or sell the Software or derivative works.
+
+c) Remove or alter any copyright notices, license terms, or security warnings.
+
+d) Use the Software to create a competing password manager product.
+
+e) Represent the Software as your own work.
+
+4. SECURITY VULNERABILITY DISCLOSURE
+
+If you discover a security vulnerability in the Software, you agree to:
+
+a) Report it privately via GitHub Security Advisories before public disclosure.
+
+b) Allow reasonable time (90 days) for the PassLink Team to address the issue.
+
+c) Coordinate disclosure timing with the PassLink Team.
+
+The PassLink Team may offer bug bounties at its discretion.
+
+5. CONTRIBUTIONS
+
+Any contributions (pull requests, patches, suggestions) you submit to the
+Software are subject to the following terms:
+
+a) You grant the PassLink Team a perpetual, worldwide, non-exclusive,
+   royalty-free license to use, modify, and distribute your contributions.
+
+b) You represent that you have the right to grant this license.
+
+c) Contributions do not grant you any ownership rights in the Software.
+
+6. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. COMMERCIAL LICENSING
+
+For commercial licensing inquiries, open a GitHub Issue or contact the
+PassLink Team through official channels listed in the repository.
+
+Commercial licenses are available for:
+- Enterprise integration
+- White-label solutions
+- Embedded use in commercial products
+
+8. TERMINATION
+
+This license automatically terminates if you violate any of its terms.
+Upon termination, you must destroy all copies of the Software in your
+possession.
+
+9. GOVERNING LAW
+
+This license shall be governed by and construed in accordance with
+applicable law, without regard to conflict of law principles.
